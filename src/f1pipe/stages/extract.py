@@ -55,7 +55,7 @@ class LiveSource:
             laps = laps.assign(Session=name, LapTime_s=laps["LapTime"].dt.total_seconds())
             frames.append(laps[["Driver", "Session", "LapNumber", "LapTime_s"]])
 
-        key = os.environ.get("WEATHERAPI_KEY", "")
+        key = os.environ.get("72fb59f6eb9e49ecb10160743260509", "")
         w = race.weather
         if not key:
             raise RuntimeError("Set WEATHERAPI_KEY to use live weather (the legacy scripts hardcoded it).")
