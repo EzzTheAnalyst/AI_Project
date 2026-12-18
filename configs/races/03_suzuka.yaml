@@ -1,0 +1,42 @@
+round: 3
+slug: suzuka
+event_name: Japan
+season: 2026
+sessions:
+- FP1
+- FP2
+- FP3
+- Q
+qualifying:
+  ALB: 91.088
+  ALO: 92.646
+  ANT: 88.778
+  BEA: 91.09
+  BOR: 89.99
+  BOT: 92.33
+  COL: 90.627
+  GAS: 89.691
+  HAD: 89.978
+  HAM: 89.567
+  HUL: 90.358
+  LAW: 90.495
+  LEC: 89.303
+  LIN: 90.109
+  NOR: 89.409
+  OCO: 90.309
+  PER: 92.206
+  PIA: 89.132
+  RUS: 89.076
+  SAI: 90.927
+  STR: 92.92
+  VER: 90.262
+grid_penalties: {}
+weather:
+  city: null
+  race_date: null
+  race_time: null
+model:
+  n_estimators: 100
+  learning_rate: 0.75
+  max_depth: 3
+legacy_script: 3_suzuka_prediction.py

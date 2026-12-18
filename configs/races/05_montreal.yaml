@@ -1,0 +1,42 @@
+round: 5
+slug: montreal
+event_name: Canada
+season: 2026
+sessions:
+- FP1
+- SQ
+- S
+- Q
+qualifying:
+  VER: 72.907
+  HAM: 72.868
+  LEC: 72.976
+  RUS: 72.578
+  ANT: 72.646
+  HAD: 72.935
+  NOR: 72.729
+  PIA: 72.781
+  LAW: 73.897
+  LIN: 73.28
+  BOR: 74.071
+  HUL: 73.886
+  BEA: 74.416
+  OCO: 74.845
+  GAS: 74.187
+  ALB: 74.851
+  SAI: 74.273
+  COL: 73.697
+  ALO: 75.196
+  PER: 75.429
+  STR: 76.195
+  BOT: 76.272
+grid_penalties: {}
+weather:
+  city: Montreal
+  race_date: '2026-05-24'
+  race_time: '16:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.3
+  max_depth: 3
+legacy_script: 5_montreal_prediction.py

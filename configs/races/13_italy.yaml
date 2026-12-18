@@ -1,0 +1,42 @@
+round: 13
+slug: italy
+event_name: Italy
+season: 2026
+sessions:
+- FP1
+- FP2
+- FP3
+- Q
+qualifying:
+  ALB: 84.356
+  ALO: 85.15
+  ANT: 82.093
+  BEA: 82.756
+  BOR: 82.517
+  BOT: 84.364
+  COL: 82.22
+  GAS: 81.786
+  HAD: 82.011
+  HAM: 82.779
+  HUL: 82.821
+  LAW: 82.004
+  LEC: 82.286
+  LIN: 82.256
+  NOR: 83.454
+  OCO: 84.595
+  PER: 81.966
+  PIA: 81.846
+  RUS: 83.453
+  SAI: 85.222
+  STR: 83.755
+  VER: 82.07
+grid_penalties: {}
+weather:
+  city: Monza
+  race_date: '2026-09-06'
+  race_time: '15:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.3
+  max_depth: 3
+legacy_script: 13_italy_prediction.py

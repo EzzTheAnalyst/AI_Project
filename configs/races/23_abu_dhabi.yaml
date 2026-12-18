@@ -1,0 +1,42 @@
+round: 23
+slug: abu_dhabi
+event_name: Abu Dhabi
+season: 2026
+sessions:
+- FP1
+- FP2
+- FP3
+- Q
+qualifying:
+  ALB: 86.102
+  ALO: 86.513
+  ANT: 84.073
+  BEA: 85.548
+  BOR: 85.476
+  BOT: 86.851
+  CAM: 96.458
+  COL: 85.32
+  GAS: 85.169
+  HAD: 83.956
+  HAM: 84.225
+  HUL: 85.21
+  LAW: 85.219
+  LEC: 84.39
+  LIN: 84.966
+  NOR: 84.309
+  PER: 86.994
+  PIA: 84.222
+  RUS: 84.16
+  SAI: 85.801
+  STR: 86.81
+  VER: 84.164
+grid_penalties: {}
+weather:
+  city: Abu Dhabi
+  race_date: '2026-12-06'
+  race_time: '17:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.05
+  max_depth: 3
+legacy_script: 23_abu_dhabi_prediction.py

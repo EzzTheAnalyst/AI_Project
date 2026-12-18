@@ -1,0 +1,40 @@
+round: 1
+slug: melbourne
+event_name: Australia
+season: 2026
+sessions:
+- FP1
+- FP2
+- FP3
+- Q
+qualifying:
+  VER: 102.025
+  HAM: 79.478
+  LEC: 79.327
+  HAD: 79.303
+  RUS: 78.518
+  ANT: 78.811
+  NOR: 79.475
+  PIA: 79.38
+  LAW: 79.994
+  LIN: 79.971
+  BOR: 80.221
+  HUL: 80.303
+  BEA: 80.311
+  OCO: 80.491
+  GAS: 80.501
+  ALB: 80.941
+  COL: 81.2
+  ALO: 81.969
+  PER: 82.605
+  BOT: 83.244
+grid_penalties: {}
+weather:
+  city: null
+  race_date: null
+  race_time: null
+model:
+  n_estimators: 100
+  learning_rate: 0.7
+  max_depth: 3
+legacy_script: 1_melbourne_prediction.py

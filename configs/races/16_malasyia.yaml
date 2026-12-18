@@ -1,0 +1,45 @@
+round: 16
+slug: malasyia
+event_name: Malaysia
+season: 2026
+sessions:
+- FP1
+- FP2
+- FP3
+- Q
+qualifying:
+  ALB: 98.6
+  ALO: 97.22
+  ANT: 95.631
+  BEA: 97.98
+  BOR: 97.673
+  BOT: 98.611
+  COL: 97.179
+  GAS: 97.21
+  HAM: 95.558
+  HUL: 95.428
+  LAW: 97.97
+  LEC: 97.023
+  LIN: 95.666
+  NOR: 97.883
+  OCO: 95.757
+  PER: 98.233
+  PIA: 98.933
+  RUS: 95.762
+  SAI: 95.871
+  STR: 97.527
+  TSU: 97.566
+  VER: 95.13
+grid_penalties:
+  HAD: 5
+  LIN: 5
+  COL: 5
+weather:
+  city: Sepang
+  race_date: '2026-10-04'
+  race_time: '15:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.15
+  max_depth: 3
+legacy_script: 16_malasyia_prediction.py

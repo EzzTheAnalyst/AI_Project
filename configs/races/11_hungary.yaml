@@ -1,0 +1,42 @@
+round: 11
+slug: hungary
+event_name: Hungary
+season: 2026
+sessions:
+- FP1
+- FP2
+- FP3
+- Q
+qualifying:
+  ALB: 80.658
+  ALO: 79.808
+  ANT: 77.479
+  BEA: 80.233
+  BOR: 79.105
+  BOT: 80.886
+  COL: 79.027
+  GAS: 78.844
+  HAD: 77.856
+  HAM: 77.219
+  HUL: 78.686
+  LAW: 78.765
+  LEC: 77.445
+  LIN: 78.281
+  NOR: 77.207
+  OCO: 79.734
+  PER: 81.322
+  PIA: 77.684
+  RUS: 77.76
+  SAI: 80.624
+  STR: 80.659
+  VER: 77.725
+grid_penalties: {}
+weather:
+  city: Budapest
+  race_date: '2026-07-26'
+  race_time: '15:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.2
+  max_depth: 3
+legacy_script: 11_hungary_prediction.py

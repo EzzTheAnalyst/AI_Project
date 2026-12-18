@@ -1,0 +1,42 @@
+round: 9
+slug: britain
+event_name: Britain
+season: 2026
+sessions:
+- FP1
+- SQ
+- S
+- Q
+qualifying:
+  ALB: 91.341
+  ALO: 93.025
+  ANT: 88.111
+  BEA: 90.063
+  BOR: 89.461
+  BOT: 91.227
+  COL: 91.321
+  GAS: 90.063
+  HAD: 88.746
+  HAM: 88.458
+  HUL: 90.076
+  LAW: 89.716
+  LEC: 88.286
+  LIN: 89.305
+  NOR: 88.877
+  OCO: 90.68
+  PER: 91.451
+  PIA: 89.032
+  RUS: 88.481
+  SAI: 90.623
+  STR: 92.863
+  VER: 88.893
+grid_penalties: {}
+weather:
+  city: Northamptonshire
+  race_date: '2026-07-05'
+  race_time: '15:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.3
+  max_depth: 3
+legacy_script: 9_britain_prediction.py

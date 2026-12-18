@@ -1,0 +1,7 @@
+{
+  "laps": "synthetic - simulated around real qualifying times",
+  "qualifying": "real - from legacy script 23_abu_dhabi_prediction.py",
+  "weather": "assumed - typical race-day conditions",
+  "synthetic": true,
+  "seed": 907700481
+}

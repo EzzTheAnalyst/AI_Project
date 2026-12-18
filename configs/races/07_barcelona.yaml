@@ -1,0 +1,41 @@
+round: 7
+slug: barcelona
+event_name: Barcelona
+season: 2026
+sessions:
+- FP2
+- FP3
+- Q
+qualifying:
+  ALB: 77.424
+  ALO: 78.815
+  ANT: 74.998
+  BEA: 76.389
+  BOR: 76.001
+  BOT: 77.757
+  COL: 76.191
+  GAS: 76.261
+  HAD: 75.077
+  HAM: 74.743
+  HUL: 76.657
+  LAW: 76.542
+  LEC: 75.281
+  LIN: 75.84
+  NOR: 75.001
+  OCO: 77.073
+  PER: 77.545
+  PIA: 75.09
+  RUS: 74.679
+  SAI: 77.827
+  STR: 78.758
+  VER: 75.021
+grid_penalties: {}
+weather:
+  city: Barcelona
+  race_date: '2026-06-14'
+  race_time: '16:00'
+model:
+  n_estimators: 100
+  learning_rate: 0.01
+  max_depth: 3
+legacy_script: 7_barcelona_prediction.py

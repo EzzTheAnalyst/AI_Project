@@ -1,0 +1,7 @@
+{
+  "laps": "synthetic - simulated around real qualifying times",
+  "qualifying": "real - from legacy script 6_monaco_prediction.py",
+  "weather": "assumed - typical race-day conditions",
+  "synthetic": true,
+  "seed": 1299128885
+}

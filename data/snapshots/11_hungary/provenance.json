@@ -1,0 +1,7 @@
+{
+  "laps": "synthetic - simulated around real qualifying times",
+  "qualifying": "real - from legacy script 11_hungary_prediction.py",
+  "weather": "assumed - typical race-day conditions",
+  "synthetic": true,
+  "seed": 209757213
+}

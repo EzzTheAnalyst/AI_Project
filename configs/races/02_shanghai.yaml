@@ -1,0 +1,42 @@
+round: 2
+slug: shanghai
+event_name: China
+season: 2026
+sessions:
+- FP1
+- SQ
+- S
+- Q
+qualifying:
+  VER: 93.002
+  HAM: 92.415
+  LEC: 92.428
+  HAD: 93.121
+  RUS: 92.286
+  ANT: 92.064
+  NOR: 92.608
+  PIA: 92.55
+  LAW: 93.765
+  LIN: 93.784
+  BOR: 93.549
+  HUL: 93.354
+  BEA: 93.197
+  OCO: 93.538
+  GAS: 92.873
+  ALB: 94.772
+  COL: 93.357
+  ALO: 95.203
+  PER: 96.906
+  BOT: 95.436
+  STR: 95.995
+  SAI: 94.317
+grid_penalties: {}
+weather:
+  city: null
+  race_date: null
+  race_time: null
+model:
+  n_estimators: 100
+  learning_rate: 0.7
+  max_depth: 3
+legacy_script: 2_shanghai_prediction.py

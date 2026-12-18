@@ -1,0 +1,7 @@
+{
+  "laps": "synthetic - simulated around real qualifying times",
+  "qualifying": "real - from legacy script 12_netherlands_prediction.py",
+  "weather": "assumed - typical race-day conditions",
+  "synthetic": true,
+  "seed": 2771615119
+}
