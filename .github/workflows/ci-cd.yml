@@ -1,6 +1,6 @@
 # What a real deployment of this pipeline would look like on GitHub Actions.
 # deploy/simulate_deploy.py runs the same stages locally.
-name: f1-predictions
+name: f1_2026_predictions
 
 on:
   push:
