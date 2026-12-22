@@ -1,7 +1,0 @@
-{
-  "laps": "synthetic - simulated around real qualifying times",
-  "qualifying": "real - from legacy script 13_italy_prediction.py",
-  "weather": "assumed - typical race-day conditions",
-  "synthetic": true,
-  "seed": 4042994330
-}
