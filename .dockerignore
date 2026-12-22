@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+data/bronze/
+data/silver/
+data/gold/
+data/raw/fastf1_cache/
+build/
+deploy/site/
+deploy/rehearsal/
+.git/
